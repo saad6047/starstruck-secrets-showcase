@@ -12,7 +12,7 @@ Starstruck Secrets brings horoscopes, tarot, coffee cup readings, love compatibi
 
 ## My contribution
 
-I'm **Saad Shakeel**, the Full-Stack Software Engineer behind [SaadStack](https://www.saadstack.net). I built the responsive platform and integrated the AI chat experience described in my portfolio.
+I'm **Saad Shakeel**, a Full-Stack Software Engineer. [SaadStack](https://www.saadstack.net) is my personal portfolio. I built the responsive platform and integrated the AI chat experience described in my portfolio.
 
 - Interactive reading experiences.
 - An OpenAI-powered reading companion.
